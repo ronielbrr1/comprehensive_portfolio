@@ -1,15 +1,19 @@
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
-    padding: 0;
-    background-color: #111F35;
-    color: #F63049;
+   
+    background: linear-gradient(135deg, #001f3f 0%, #0074D9 100%);
+    color: #ffffff;
     line-height: 1.6;
 }
 
 nav {
-    background-color: #D02752;
-    padding: 10px;
+    background-color: #001f3f;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav ul {
@@ -21,40 +25,52 @@ nav ul {
 
 nav li {
     display: inline;
-    margin: 0 15px;
+    margin: 0 20px;
 }
 
 nav a {
-    color: white;
+    color: #7FDBFF;
     text-decoration: none;
     font-weight: bold;
+    transition: color 0.3s ease;
+    padding: 5px 10px;
+    border-radius: 5px;
 }
 
 nav a:hover {
-    color: #F63049;
+    color: #ffffff;
+    background-color: rgba(127, 219, 255, 0.2);
 }
 
 header {
     text-align: center;
-    padding: 20px;
-    background-color: #D02752;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0074D9 0%, #001f3f 100%);
     color: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
 }
 
 header img {
     border-radius: 50%;
-    border: 5px solid #8A244B;
+    border: 5px solid #7FDBFF;
 }
 
-h1, h2 {
+h1 {
+    margin: 10px 0;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+h2 {
     margin: 0;
+    font-size: 1.8em;
+    color: #7FDBFF;
 }
 
 section {
-    margin: 20px;
-    padding: 20px;
-    background-color: #8A244B;
-    border-radius: 8px;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 800px;
     color: white;
 }
 
@@ -64,16 +80,23 @@ ul {
 }
 
 li {
-    margin-bottom: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: rgba(127, 219, 255, 0.1);
+    border-radius: 5px;
 }
 
 article {
-    margin-bottom: 20px;
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
 }
 
 footer {
     text-align: center;
-    padding: 10px;
-    background-color: #D02752;
+    padding: 20px;
+    background-color: #001f3f;
     color: white;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
 }
