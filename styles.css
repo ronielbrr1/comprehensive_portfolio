@@ -112,6 +112,30 @@ section {
     margin-bottom: 10px;
 }
 
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.edu-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.edu-item:hover {
+    transform: translateY(-5px);
+}
+
+.edu-item img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
 ul {
     list-style-type: none;
     padding: 0;
