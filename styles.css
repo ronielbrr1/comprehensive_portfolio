@@ -46,6 +46,7 @@ header {
     background-position: center;
     color: white;
     box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    border-bottom: 5px solid #7FDBFF;
 }
 
 header img {
@@ -60,9 +61,12 @@ h1 {
 }
 
 h2 {
-    margin: 0;
+    margin: 0 0 20px 0;
     font-size: 1.8em;
     color: #7FDBFF;
+    border-bottom: 2px solid #7FDBFF;
+    padding-bottom: 10px;
+    display: inline-block;
 }
 
 section {
@@ -77,6 +81,13 @@ section {
     text-align: center;
 }
 
+#projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
 ul {
     list-style-type: none;
     padding: 0;
@@ -87,13 +98,50 @@ li {
     padding: 10px;
     background-color: rgba(127, 219, 255, 0.1);
     border-radius: 5px;
+    list-style: none;
+    position: relative;
+    padding-left: 30px;
+}
+
+li:before {
+    content: "✓";
+    position: absolute;
+    left: 10px;
+    color: #7FDBFF;
+    font-weight: bold;
 }
 
 article {
     margin-bottom: 25px;
     padding: 20px;
-    background-color: rgba(255,255,255,0.1);
-    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(127, 219, 255, 0.2), rgba(0, 31, 63, 0.3));
+    border: 2px solid rgba(127, 219, 255, 0.5);
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+article:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+article:hover:before {
+    left: 100%;
+}
+
+article:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    border-color: #7FDBFF;
 }
 
 footer {
