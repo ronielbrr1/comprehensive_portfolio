@@ -7,6 +7,33 @@ body {
     line-height: 1.6;
 }
 
+nav {
+    background-color: #D02752;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F63049;
+}
+
 header {
     text-align: center;
     padding: 20px;
