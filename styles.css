@@ -34,16 +34,8 @@ nav a {
     color: #7FDBFF;
     text-decoration: none;
     font-weight: bold;
-    transition: all 0.3s ease;
     padding: 5px 10px;
     border-radius: 5px;
-}
-
-nav a:hover {
-    color: #ffffff;
-    background-color: rgba(127, 219, 255, 0.2);
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
 
 header {
@@ -78,6 +70,11 @@ section {
     padding: 25px;
     max-width: 800px;
     color: white;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
 }
 
 ul {
@@ -97,14 +94,6 @@ article {
     padding: 20px;
     background-color: rgba(255,255,255,0.1);
     border-radius: 10px;
-    transition: all 0.3s ease;
-    cursor: pointer;
-}
-
-article:hover {
-    background-color: rgba(255,255,255,0.2);
-    transform: translateY(-5px);
-    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
 }
 
 footer {
