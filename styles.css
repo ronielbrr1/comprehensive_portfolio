@@ -1,8 +1,10 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
-   
-    background: linear-gradient(135deg, #001f3f 0%, #0074D9 100%);
+  
+    background-image: url('bg.gif');
+    background-size: cover;
+    background-attachment: fixed;
     color: #ffffff;
     line-height: 1.6;
 }
@@ -32,7 +34,7 @@ nav a {
     color: #7FDBFF;
     text-decoration: none;
     font-weight: bold;
-    transition: color 0.3s ease;
+    transition: all 0.3s ease;
     padding: 5px 10px;
     border-radius: 5px;
 }
@@ -40,12 +42,16 @@ nav a {
 nav a:hover {
     color: #ffffff;
     background-color: rgba(127, 219, 255, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
 
 header {
     text-align: center;
     padding: 40px 20px;
-    background: linear-gradient(135deg, #0074D9 0%, #001f3f 100%);
+    background-image: url('mainbg.gif');
+    background-size: cover;
+    background-position: center;
     color: white;
     box-shadow: 0 4px 20px rgba(0,0,0,0.3);
 }
@@ -91,12 +97,27 @@ article {
     padding: 20px;
     background-color: rgba(255,255,255,0.1);
     border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+article:hover {
+    background-color: rgba(255,255,255,0.2);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
 }
 
 footer {
-    text-align: center;
     padding: 20px;
     background-color: #001f3f;
     color: white;
     box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+footer h2 {
+    grid-column: span 2;
 }
